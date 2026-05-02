@@ -1,0 +1,60 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: rgb(240, 221, 198);
+}
+
+#controls {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#search {
+    flex: 1;
+    padding: 8px;
+}
+
+#category, #btnRender {
+    padding: 8px;
+}
+
+#main-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    align-items: start;
+}
+
+
+#product-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.card {
+    border: 1px solid #000000;
+    border-radius: 6px;
+    padding: 12px;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 4px;
+    margin-bottom: 8px;
+}
+
+#product-details {
+    border: 1px solid #000000;
+    border-radius: 6px;
+    padding: 16px;
+    position: sticky;
+    top: 20px;
+}
